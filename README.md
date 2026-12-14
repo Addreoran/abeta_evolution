@@ -68,6 +68,8 @@ python3 count_position_z_calue_table.py --final_file <path>  --organisms <lis> -
 python3 plot_Z_hist.py --final_file <path> --files <dict> 
 python3 general_mutation_table.py --final_file <path> --aminoacids_positions <dict> --result_file <path>
 python3 specific_mutations_table.py --final_file <path> --TaxIds <list> --aminoacids_positions <list> --result_file <path>
+python3 position_mutation.py --final_file <path> --result_file <path>
+
 ```
 
 The final file is generated using the script select_non_redundant_proteins and is named final_file_aligned.csv. This
