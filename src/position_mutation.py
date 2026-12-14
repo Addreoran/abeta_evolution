@@ -94,13 +94,13 @@ def make_plot(data, file, width=0.35, ylabel="", xlabel=""):
 
 @click.option('--final_file', default="./result/final_file_aligned.csv",
               help='Path to finale file from script "select_nonredundant_proteins.py".')
-@click.option('--save_file', default="./result/position_mutations.csv",
+@click.option('--result_file', default="./result/position_mutations.csv",
               help='Names of files generated from count_position_z_value_table.py')
-def run(final_file, save_file):
+def run(final_file, result_file):
     aa_place = [5, 12, 13]
     data1 = load_data(final_file)
     data = prepare_data(data1, aa_place)
-    make_csv(data, save_file, data1)
+    make_csv(data, result_file, data1)
 
 
 run()
